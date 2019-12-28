@@ -8,6 +8,7 @@ Below are all current commands within the plugin.
 
 * _/blueprints list_
   * Lists all the blueprints in a nice, easy to read fashion. To recieve a blueprint, simply click on the name that is presented within the chat box.
+![/blueprints list image](blueprintsList.png)
 
 
 * _/blueprints remove_
