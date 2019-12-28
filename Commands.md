@@ -8,7 +8,7 @@ Below are all current commands within the plugin.
 
 * _/blueprints list_
   * Lists all the blueprints in a nice, easy to read fashion. To recieve a blueprint, simply click on the name that is presented within the chat box.
-![Example of /blueprints list](https://imgur.com/a/5YHYDgs)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/5YHYDgs" data-context="false" ><a href="//imgur.com/a/5YHYDgs"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 * _/blueprints remove_
   * Removes the blueprint of the block in the players hand. You must hold the blueprint in your hand to remove it! (Get it with */blueprints list*)!
