@@ -8,7 +8,7 @@ Below are all current commands within the plugin.
 
 * _/blueprints list_
   * Lists all the blueprints in a nice, easy to read fashion. To recieve a blueprint, simply click on the name that is presented within the chat box.
-![Owo](file:///D:/blueprintsList.png)
+
 
 * _/blueprints remove_
   * Removes the blueprint of the block in the players hand. You must hold the blueprint in your hand to remove it! (Get it with */blueprints list*)!
