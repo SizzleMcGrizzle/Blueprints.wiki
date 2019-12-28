@@ -11,4 +11,6 @@ These features are configurable + more:
 
 To see commands, check out: [Commands](https://github.com/SizzleMcGrizzle/Blueprints/wiki/Commands)
 
+To see settings documentation, check out: [settings.yml](https://github.com/SizzleMcGrizzle/Blueprints/wiki/settings.yml)
+
 
