@@ -8,8 +8,10 @@ Below are all current commands within the plugin.
 
 * _/blueprints list_
   * Lists all the blueprints in a nice, easy to read fashion. To recieve a blueprint, simply click on the name that is presented within the chat box.
-![/blueprints list image](blueprintsList.png)
-
+<details>
+  <summary>/blueprints list Image</summary>
+  ![list](https://github.com/SizzleMcGrizzle/Blueprints/blob/master/images/blueprintsList.png)
+</details>
 
 * _/blueprints remove_
   * Removes the blueprint of the block in the players hand. You must hold the blueprint in your hand to remove it! (Get it with */blueprints list*)!
